@@ -7,7 +7,7 @@
         "indent-spaces": 4,
 
         // --- The Brace & Block Expander ---
-        "add-brackets": true,
+        "add-brackets": false,
         "keep-one-line-blocks": true,
 
         // --- Clean & Compact Layout ---
